@@ -1,0 +1,71 @@
+{
+  "name": "Corporate Navy Retail Analytics",
+  "dataColors": [
+    "#1E3A8A",
+    "#3B82F6",
+    "#10B981",
+    "#F59E0B",
+    "#EF4444",
+    "#6366F1",
+    "#8B5CF6",
+    "#64748B"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E3A8A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "general": [
+          {
+            "responsive": true
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "categoryAxis": [
+          {
+            "showGridlines": false,
+            "labelColor": { "solid": { "color": "#475569" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "showGridlines": true,
+            "gridlineColor": { "solid": { "color": "#F1F5F9" } },
+            "labelColor": { "solid": { "color": "#475569" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1E3A8A" } },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#64748B" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}
